@@ -25,3 +25,50 @@ Broad adoption of Machine to Machine (M2M) technology began in the 1980s with wi
 In the 1990s, M2M began moving toward wireless technologies. ADEMCO built their own private radio network to address intrusion and smoke detection because budding cellular connectivity was too expensive. 
 
 In 1995, Siemens introduced the first cellular module built for M2M.
+
+# Why Internet of Things
+IoT has become one of the most important technologies of recent times. Now that we can connect objects like kitchen appliances, cars, thermostats, baby monitors to the internet via embedded devices, seamless communication is possible between people, processes, and things.Iot also provides Machine learning and Artificial intelligence which in turn is a boon for a business working in this booming space. 
+
+Current environment suits Iot with:
+
+* Global Connectivity  
+* Widespread Adoption of Internet protocol
+* Computing Economics
+* Miniaturization 
+* Advances in Data Analytics 
+* Rise of Cloud Computing
+
+By means of low-cost computing, the cloud, big data, analytics, and mobile technologies, physical things can share and collect data with minimal human intervention. The physical world meets the digital world and they cooperate.
+
+#Pros and cons of IoT
+The Iot has revolutionized to great extent these many years , below are some of the pros:
+
+* Fully integrated and highly intelligent system
+* Accessible from anywhere around the world 
+* Capabilities to configure for different level authorities
+* Can be used for both automatic and manual operations
+* Easy to track the records of events
+* A comprehensive approach towards secure life
+
+With advantages comes some concerns over the platform:
+
+Certain hacking and security related issues still persist
+Complexity of the technology is still a questionable aspect
+High end technology brings high cost.
+
+# Cloud services for swift business
+A cloud service is any service made available to users on demand via the Internet from a cloud computing provider’s servers as opposed to being provided from a company’s own on-premises servers. Cloud services are designed to provide easy, scalable access to applications, resources and services, and are fully managed by a cloud services provider.
+
+On a business point of view, cloud services are boon for the expansion with features like:
+
+* **Flexibility:** Remote cloud servers offer almost unlimited bandwidth and storage space, which allows businesses to instantly scale up and down their capacities to support growth and cope when website traffic increases.
+Cloud computing also allows for improved workplace flexibility, as employees can access applications and data on a remote server off-site, anywhere and at any time, as long as internet connection is available.
+Business continuity: Businesses can guarantee reliable disaster recovery and backup solutions without the hassle of setting them up on a physical device, since the cloud itself is designed in such a way that data stored in it is mirrored across the servers, so that if one fails, data is instantly backed up. 
+* **Cost efficiency:** Cloud-based services are much cheaper to use, as they are typically deployed on a pay-per-use basis, which means businesses can rent exactly what they need and guarantee a return on investment. Many small and medium-sized businesses with limited budgets are recognising the benefits of cloud computing.
+* **Improved collaboration:** The cloud environment has been shown to significantly increase collaboration between groups and communities who have access to the same files. It removes the communication limitations of traditional IT models and makes it much quicker and easier for employees working in different locations to access information and collaborate with team members and key personnel. This helps to streamline processes and means more work gets done in less time.
+* **Scalability and performance:** Cloud technology is designed to be scaled to meet business’s changing IT requirements. As a company grows, it is inevitable that more storage space and bandwidth will be required to cope with increasing traffic to the website. Cloud servers can be deployed automatically to help businesses scale up and down and ensure optimum performance under heavy loads. Cloud technology also improves website speed and minimises downtime
+* **Automatic software update:**These ensure round the clock maintenance of cloud servers including security updates freeing up time and money that businesses spend doing this in-house.
+* **Environmentally friendly:**cloud-based services are very environmentally friendly. Using a pay-per-use virtual environment for data storage and running web applications means less energy consumption and carbon emissions in the workplace. Cloud computing also reduces physical hardware needs, which means less IT equipment is required in the office.
+
+
+
