@@ -40,7 +40,7 @@ Current environment suits Iot with:
 
 By means of low-cost computing, the cloud, big data, analytics, and mobile technologies, physical things can share and collect data with minimal human intervention. The physical world meets the digital world and they cooperate.
 
-#Pros and cons of IoT
+# Pros and cons of IoT
 The Iot has revolutionized to great extent these many years , below are some of the pros:
 
 * Fully integrated and highly intelligent system
