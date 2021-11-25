@@ -1,4 +1,4 @@
-# Table of content
+# Preface
 [ Back up and restore](#back-up-restore-io)
 
 # Back up and restore using MongoDB
