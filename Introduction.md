@@ -15,7 +15,7 @@ The objective of this document is to:
 * provide insight of the Nebula platform and get the idea services rendered by the platform
 * know core architecture, its features of Orahi nebula platform with different deployment scenarios 
 * TBD
-# Digitalization: Introduction to IoT
+[Digitalization] Introduction to IoT
 
 
 [click here ](www.google.com)
