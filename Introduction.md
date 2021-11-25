@@ -1,15 +1,21 @@
 # Preface
-[ Back up and restore](#back-up-restore-io)
 
-# Back up and restore using MongoDB
-MongoDB **Atlas** provides _an_ easy way to host and `manage your data in the cloud`. This document guides you through backing up critical data of mSafety
+# Audience
+This document is targeted to have insights of the Orahi Nebula platform for developers , testers, business analysts, managers , and team leads. This document  provides readers an overall understanding of how Nebula works to provide platform as service.
 
+# Objectives
+The Internet of Things (IoT) is aimed at enabling the interconnection and integration of the physical world and the cyber space. It represents the trend of future networking, and leads the third wave of the IT industry revolution.
 
-| My table | Your table | Host Table |
----|---|---
-| Apple | Mango | Na
-| juice | Water | Na
-| Bread | Custard | Na
+The objective of this document is to:
+
+* have brief knowledge on history of Orahi nebula platform
+* Pros and cons of Internet of things
+* show how nebula platform will help business grow to greater heights
+* know the different projects handled by Orahi nebula platform
+* provide insight of the Nebula platform and get the idea services rendered by the platform
+* know core architecture, its features of Orahi nebula platform with different deployment scenarios 
+* TBD
+# Digitalization: Introduction to IoT
 
 
 [click here ](www.google.com)
